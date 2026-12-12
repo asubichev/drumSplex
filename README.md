@@ -1,4 +1,4 @@
-# drum-machine
+# drumSplex
 
 Keyboard-only 16-step drum machine. Open `index.html` in a browser.
 
